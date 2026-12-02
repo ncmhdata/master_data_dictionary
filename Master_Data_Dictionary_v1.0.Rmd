@@ -758,7 +758,7 @@ rescom_signup <- read.csv("../Individual_Surveys/Research Community Signup/Resea
 This assessment was administered to all new participants entering NCMH, as well as being sent to existing participants to allow for existing data to be refreshed/ updated. This collected details about the participants demographics, psychiatric history, treatments, children, family psychiatric history, treatments, physical health, and substance use.
 
 **Total Variables**: `r nrow(rescom_signup %>% group_by(new_variable_name) %>% slice(1))`
-<br>**Total Participants**: 520+ 
+<br>**Total Participants**: 800+ 
 <br>**Recruitment Dates**: May 2026 - Present
 <br>**Recruitment Method**: Participant Self-completed 
 <br>**Data Collection Method**: Online (REDCap) 
@@ -784,6 +784,46 @@ pdf_button(
 
 # TABLE
 create_tab(data = rescom_signup)
+
+```
+
+## Research Community Social Functioning & Wellbeing
+
+```{r, echo = FALSE}
+
+rescom_socialwell <- read.csv("../Individual_Surveys/Research Community Social Functioning & Wellbeing/Research Community Social Functioning & Wellbeing.csv", fileEncoding = "latin1")
+
+```
+
+This assessment was administered to all existing participants from the NCMH Research Community, including those who completed the **Research Community Signup** survey and other surveys (e.g., previous iterations of **Brief Assessments**). Participants completing the Research Community Signup survey were automatically sent this survey as a followup, all other eligible participants were emailed about this survey directly. This collected details about the participants demographics, social support, quality of life, wellbeing, gambling, loneliness, self-harm and suicide, life satisfaction, functioning, and economic stability. 
+
+**Total Variables**: `r nrow(rescom_socialwell %>% group_by(new_variable_name) %>% slice(1))`
+<br>**Total Participants**: 0+ 
+<br>**Recruitment Dates**: Jan 2027 - Present
+<br>**Recruitment Method**: Participant Self-completed 
+<br>**Data Collection Method**: Online (REDCap) 
+<br>**Status**: Open
+<br>**Principal Investigator**: Prof. Jonathan Bisson 
+<br>**Standardised Scales Included**: WEMWBS-7, EQ-5D-5L, WSAS, GSGB, PGSI, MSPSS, UCLA-3, PHQ-9, GAD-7, DIALOG
+
+```{r, echo = FALSE}
+
+# CSV FILE
+csv_button(
+  file_path = "../Individual_Surveys/Research Community Social Functioning & Wellbeing/Research Community Social Functioning & Wellbeing.csv",
+  name = "NCMH Research Community Social Functioning & Wellbeing",
+  ext = ".csv"
+)
+
+# PDF FILE
+pdf_button(
+  file_path = "../Individual_Surveys/Research Community Social Functioning & Wellbeing/Research Community Social Functioning & Wellbeing.pdf",
+  name = "NCMH Research Community Social Functioning & Wellbeing",
+  ext = ".pdf"
+)
+
+# TABLE
+create_tab(data = rescom_socialwell)
 
 ```
 
@@ -1330,7 +1370,7 @@ preddict <- read.csv("../Individual_Surveys/PreDDICT Assessment/PreDDICT Assessm
 ```
 
 **Total Variables**: `r nrow(preddict %>% group_by(new_variable_name) %>% slice(1))`
-<br>**Total Participants**: 1395+
+<br>**Total Participants**: 1421+
 <br>**Recruitment Dates**: Nov 2022 - Present
 <br>**Recruitment Method**: Participant Self-completed
 <br>**Data Collection Method**: Online (REDCap) 
@@ -1370,7 +1410,7 @@ gassp <- read.csv("../Individual_Surveys/GASSP Assessment/GASSP Assessment.csv",
 ```
 
 **Total Variables**: `r nrow(gassp %>% group_by(new_variable_name) %>% slice(1))`
-<br>**Total Participants**: 430+
+<br>**Total Participants**: 593+
 <br>**Recruitment Dates**: Jul 2023 - Present
 <br>**Recruitment Method**: Participant Self-completed
 <br>**Data Collection Method**: Online (REDCap) 
@@ -1410,7 +1450,7 @@ meno <- read.csv("../Individual_Surveys/Menopause Survey/Menopause Survey.csv", 
 ```
 
 **Total Variables**: `r nrow(meno %>% group_by(new_variable_name) %>% slice(1))`
-<br>**Total Participants**: 200+
+<br>**Total Participants**: 327+
 <br>**Recruitment Dates**: Sep 2026 - Present
 <br>**Recruitment Method**: Participant Self-completed
 <br>**Data Collection Method**: Online (REDCap) 
@@ -1792,11 +1832,11 @@ BASELINE: Administered to participants through two recruitment streams, either o
 12-MONTH FOLLOWUP: Administered to participants 12-months after the completion of the baseline assessment, this followup was automatically sent to participants via email. This assessment is identical to the 6-month followup and collected details about the participants social support, services accessed, life events/ trauma experiences, depression and anxiety symptoms, resilience, emotion regulation, self-compassion, and borderline personality disorder symptoms.
 
 **Total Variables**: `r nrow(mwmhle_v2 %>% group_by(new_variable_name) %>% slice(1))`
-<br>**Total Participants**: 720+
-<br>**Recruitment Dates**: Jan 2024 - Present
+<br>**Total Participants**: 730
+<br>**Recruitment Dates**: Jan 2024 - Jan 2027
 <br>**Recruitment Method**: Participant Self-completed 
 <br>**Data Collection Method**: Online (REDCap) 
-<br>**Status**: Open 
+<br>**Status**: Closed 
 <br>**Principal Investigator**: Dr. Cerith Waters
 <br>**Standardised Scales Included**: MAAS, CEQ, PTGI, PBQ, BISQ, ACE, ITQ, MSPSS, PHQ-9, GAD-7, DERS-SF, ECR-S, SCS-SF, CD-RISC-10, LEC-5, BPS
 
@@ -2196,7 +2236,7 @@ trauma_survey <- read.csv("../Individual_Surveys/Trauma Survey/Trauma Survey.csv
 Developed in 2023, the latest version of the trauma-focussed assessment was developed using many of the questions/ variables from earlier iterations. Utilising both open (e.g. social media, newsletters, NCMH website) and systematic (signposted to the study at NHS healthboards/ sites) recruitment methods, this study aims to recruit individuals who have experienced trauma in their lifetime. This assessment collects details about the participants demographics, life events/ trauma experiences, depression and anxiety symptoms, psychiatric history, wellbeing, work and social adjustment, and gambling experiences.
 
 **Total Variables**: `r nrow(trauma_survey %>% group_by(new_variable_name) %>% slice(1))` 
-<br>**Total Participants**: 1700+
+<br>**Total Participants**: 1752+
 <br>**Recruitment Dates**: Jun 2023 - Present
 <br>**Recruitment Method**: Online (REDCap)
 <br>**Data Collection Method**: Participant Self-completed
